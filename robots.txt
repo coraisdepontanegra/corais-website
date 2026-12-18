@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://coraisdepontanegra.com.br/sitemap.xml
